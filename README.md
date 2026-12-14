@@ -82,10 +82,11 @@ and why a plugin can do this at all.
 - `plugin/delayer.lua`: hold/release (the placeholder swap)
 - `plugin/config.lua`: per-channel delays, persistence, and duration parsing
 - `plugin/selftest.lua`: `/delay selftest`
-- `types/`: LuaLS definitions copied from chatterino2 `docs/lua-meta`. Note
-  that `c2.ChannelType` keys are currently lowercase at runtime (`twitch`),
+- `types/`: LuaLS definitions copied from chatterino2 `docs/lua-meta`. Nightlies
+  from before 2026-11-01 may expose `c2.ChannelType` keys in lowercase (`twitch`),
   unlike these definitions
-  ([chatterino2#7127](https://github.com/Chatterino/chatterino2/issues/7127)).
+  ([chatterino2#7127](https://github.com/Chatterino/chatterino2/issues/7127),
+  since fixed). The plugin accepts both.
 
 [TESTING-WINDOWS.md](TESTING-WINDOWS.md) sets up a portable nightly with the
 plugin linked from a git checkout, and has a manual test checklist.
